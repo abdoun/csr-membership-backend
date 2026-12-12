@@ -4,7 +4,7 @@ services:
       APP_ENV: dev
     build: .
     ports:
-      - "8000:80"
+      - "${APP_PORT:-8000}:80"
     volumes:
       - .:/var/www/html
 
